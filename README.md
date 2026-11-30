@@ -2,7 +2,7 @@
 
 Classifying single ECG heartbeats into five arrhythmia classes with a **SimpleRNN** and an **LSTM**, and showing why the LSTM handles long sequences better.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/ECG_Arrhythmia_RNN_LSTM.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Joelcrl/ecg-arrhythmia-rnn-lstm/blob/main/GSLC_DL_Session9.ipynb)
 
 | Model | Test accuracy | Macro F1 |
 | --- | --- | --- |
@@ -157,7 +157,7 @@ The SimpleRNN's gradient drops to about **1% of its peak at time steps 20–65**
 
 ```
 .
-├── ECG_Arrhythmia_RNN_LSTM.ipynb   # full notebook with all outputs
+├── GSLC_DL_Session9.ipynb   # full notebook with all outputs
 ├── models/
 │   └── ecg_lstm.keras              # trained LSTM model
 ├── images/                         # figures used in this README
@@ -177,7 +177,7 @@ The dataset is not included because of its size (~500 MB). The notebook download
 **Locally**
 ```bash
 pip install -r requirements.txt
-jupyter notebook ECG_Arrhythmia_RNN_LSTM.ipynb
+jupyter notebook GSLC_DL_Session9.ipynb
 ```
 
 ### Pipeline

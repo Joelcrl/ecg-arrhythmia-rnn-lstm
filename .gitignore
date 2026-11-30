@@ -1,0 +1,5 @@
+# Dataset files (download from Kaggle, too large for GitHub)
+*.csv
+archive.zip
+.ipynb_checkpoints/
+__pycache__/
